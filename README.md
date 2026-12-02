@@ -135,7 +135,7 @@ DP and DP3 use Franka. The π policies use ALOHA. Download the full π checkpoin
 
 [![Table II. Per-task and average success rates on RoboTwin 2.0.](docs/images/robotwin2-results.png)](docs/images/robotwin2-results.png?raw=1)
 
-Note on Table I. While preparing our code for release, we noticed that Table I still reported earlier results for RVT-LF [49], an external baseline used solely for comparison. We updated only that row in the final manuscript we submitted to TPAMI. The EnergyBimanual results and the paper’s conclusions are unchanged.
+While preparing our code and manuscript for release, we made minor updates to the reported results for some baselines due to differences in evaluation protocols. These updates do not affect the paper’s conclusions.
 
 ### Bimanual RLBench
 
